@@ -1,0 +1,6 @@
+name: AnvilFalls
+version: '${version}'
+
+main: me.cutzuu.anvilFalls.AnvilFalls
+api-version: '26.3'
+load: POSTWORLD
