@@ -1,0 +1,11 @@
+#-----------------------------------------------#
+#                   AnvilFalls                  #
+#                                               #
+#                     Cutzuu                    #
+#-----------------------------------------------#
+
+
+# How many anvils do you want falling every half-second?
+# 200 - HARD
+# 100 - EASY
+quantity: 200

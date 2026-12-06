@@ -3,4 +3,15 @@ version: '${version}'
 
 main: me.cutzuu.anvilFalls.AnvilFalls
 api-version: '26.3'
-load: POSTWORLD
+
+commands:
+  reloadconfig:
+    description: Reload the plugin config.
+    usage: /anvilfalls <subcommand>
+    aliases: [ anvilfalls, af, afalls ]
+    permission: anvilfalls.reload
+
+permissions:
+  anvilfalls.reload:
+    description: Allows user to reload AnvilFalls.
+    default: op
