@@ -11,3 +11,5 @@ Minecraft plugin where anvils are falling around you. Good luck.
 
 ### Notes
 - Multiplayer not tested.
+
+[All rights reserved. Cutzuu](https://github.com/cutzuu/.github/blob/main/documentation/license.md)
